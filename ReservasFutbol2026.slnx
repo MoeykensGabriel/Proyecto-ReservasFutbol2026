@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="ReservasFutbol2026/ReservasFutbol2026.csproj" />
+  <Project Path="ReservasFutbol.Infrastructure/ReservasFutbol2026.Infrastructure.csproj" />
+  <Project Path="ReservasFutbol2026.Api/ReservasFutbol2026.Api.csproj" />
+  <Project Path="ReservasFutbol2026.Application/ReservasFutbol2026.Application.csproj" />
+  <Project Path="ReservasFutbol2026.Domain/ReservasFutbol2026.Domain.csproj" />
 </Solution>
