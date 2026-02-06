@@ -1,0 +1,6 @@
+@ReservasFutbol2026_HostAddress = http://localhost:5254
+
+GET {{ReservasFutbol2026_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
